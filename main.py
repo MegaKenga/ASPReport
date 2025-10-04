@@ -5,6 +5,8 @@ from dotenv import load_dotenv
 from dadata import Dadata
 import os
 
+load_dotenv()
+
 
 LOAD_FROM = openpyxl.load_workbook('filetoadd.xlsx')
 LOAD_FROM_SHEET = LOAD_FROM.active
